@@ -1,0 +1,50 @@
+/* Design tokens: artistic high-contrast 5-panel system */
+:root {
+  /* Panel Surfaces */
+  --panel-ink: #101210;
+  --panel-ink-soft: #1a1e1a;
+  --panel-cream: #f4ede2;
+  --panel-paper: #fbf7f0;
+  --panel-moss: #152b22;
+
+  /* Text */
+  --text-ink: #141614;
+  --text-muted: #50544e;
+  --text-light: #f4ede2;
+  --text-light-muted: #b6bdb4;
+
+  /* Bold Frame & Accent Colors */
+  --accent-lime: #c8f169;
+  --accent-terra: #e05a2b;
+  --accent-moss: #1f5c43;
+  --accent-sky: #7bdff2;
+
+  /* Borders & Shadows */
+  --border-dark: rgba(244, 237, 226, 0.16);
+  --border-light: rgba(20, 22, 20, 0.14);
+  --shadow-frame: 0 22px 44px -18px rgba(16, 18, 16, 0.28);
+
+  /* Typography */
+  --font-display: 'Syne', system-ui, -apple-system, sans-serif;
+  --font-serif: 'Instrument Serif', 'Iowan Old Style', Georgia, serif;
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  /* Fluid Type Scale */
+  --text-xs: clamp(0.76rem, 0.72rem + 0.15vw, 0.85rem);
+  --text-sm: clamp(0.9rem, 0.86rem + 0.2vw, 1rem);
+  --text-base: clamp(1rem, 0.96rem + 0.24vw, 1.12rem);
+  --text-lg: clamp(1.2rem, 1.05rem + 0.65vw, 1.55rem);
+  --text-xl: clamp(1.85rem, 1.35rem + 2.2vw, 3.15rem);
+  --text-monument: clamp(2.55rem, 12vw, 9.5rem);
+
+  /* Layout */
+  --container-max: 1040px;
+  --radius-md: 18px;
+  --radius-lg: 26px;
+  --radius-pill: 999px;
+
+  /* GPU Curves (reference-inspired) */
+  --ease-reveal: cubic-bezier(0.7, 0, 0.3, 1);
+  --ease-clip: cubic-bezier(0.9, 0, 0.1, 1);
+  --ease-flip: cubic-bezier(0.22, 1, 0.36, 1);
+}

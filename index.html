@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101210">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23101210'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23c8f169' font-family='sans-serif' font-weight='800' font-size='18'%3EL%3C/text%3E%3C/svg%3E">
+  <meta name="description" content="Lokdrak · Desarrollo de sistemas, webs rápidas, cartas digitales sin comisiones y herramientas local-first a medida.">
+  <title>Lokdrak · Sistemas Web y Soluciones a Medida</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Syne:wght@700;800&display=swap">
+  <link rel="stylesheet" href="./styles/tokens.css">
+  <link rel="stylesheet" href="./styles/main.css">
+  <link rel="stylesheet" href="./styles/sections.css">
+</head>
+<body>
+  <header class="floating-nav">
+    <a class="nav-brand" href="#portada">Lokdrak</a>
+    <nav class="nav-links" aria-label="Navegación">
+      <a href="#problema">Problema</a>
+      <a href="#solucion">Solución</a>
+      <a href="#casos">Casos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <a class="btn btn-lime btn-sm" data-wa-default href="https://wa.me/51918760291" target="_blank" rel="noopener noreferrer">
+      WhatsApp
+    </a>
+  </header>
+
+  <main>
+    <!-- Panel 1: Portada / Pieza Central -->
+    <section id="portada" class="panel-hero">
+      <div class="hero-center">
+        <span class="hero-kicker" data-reveal="up">Sistemas Web · Mobile-First · Local-First</span>
+        <h1 class="hero-wordmark">
+          <span class="reveal-mask" data-reveal><span class="reveal-line">LOKDRAK</span></span>
+        </h1>
+        <p class="hero-phrase" data-reveal="up" style="--reveal-delay:0.14s;">
+          Sistemas rápidos y webs a medida que venden desde cualquier celular.
+        </p>
+        <div data-reveal="up" style="--reveal-delay:0.24s;">
+          <a class="btn btn-lime" href="#casos">Ver proyectos reales</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Panel 2: El Problema Real -->
+    <section id="problema" class="panel-problem">
+      <div class="container">
+        <span class="panel-eyebrow" data-reveal="up">El problema real</span>
+        <h2 class="problem-statement">
+          <span class="reveal-mask" data-reveal><span class="reveal-line">Tu negocio pierde ventas cuando depende de <em>PDFs lentos y chats sueltos</em></span></span>
+        </h2>
+
+        <div class="problem-frame" data-reveal="clip">
+          <svg class="problem-graphic" viewBox="0 0 240 160" fill="none" aria-hidden="true">
+            <rect x="10" y="14" width="220" height="132" rx="18" fill="#101210"/>
+            <rect x="24" y="30" width="94" height="16" rx="8" fill="#e05a2b"/>
+            <rect x="24" y="58" width="192" height="12" rx="6" fill="#2c312c"/>
+            <rect x="24" y="80" width="150" height="12" rx="6" fill="#2c312c"/>
+            <circle cx="192" cy="116" r="20" fill="#c8f169"/>
+            <path d="M184 116l6 6 11-12" stroke="#101210" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <p class="problem-sub">
+            Menús que tardan en abrir, clientes que compran una vez y se olvidan de volver, y prospectos perdidos en notas o mensajes sin seguimiento.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Panel 3: La Solución / Piezas a Medida -->
+    <section id="solucion" class="panel-solution">
+      <div class="container">
+        <span class="panel-eyebrow" data-reveal="up">Piezas a medida</span>
+        <h2 class="section-heading">
+          <span class="reveal-mask" data-reveal><span class="reveal-line">Herramientas ligeras hechas para funcionar hoy</span></span>
+        </h2>
+
+        <div id="piece-tabs" class="piece-tabs" role="group" aria-label="Selecciona una pieza digital"></div>
+
+        <div class="stage-3d-wrap" data-reveal="up">
+          <article id="solution-stage" class="solution-stage" aria-live="polite">
+            <span id="stage-badge" class="stage-badge"></span>
+            <h3 id="stage-title" class="stage-title"></h3>
+            <p id="stage-copy" class="stage-copy"></p>
+            <a id="stage-cta" class="btn btn-lime" href="https://wa.me/51918760291" target="_blank" rel="noopener noreferrer">
+              Cotizar esta pieza por WhatsApp
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Panel 4: Casos y Productos Reales (3 pantallas por proyecto) -->
+    <section id="casos" class="panel-cases">
+      <div class="container">
+        <div class="cases-header" data-reveal="up">
+          <span class="panel-eyebrow">Casos y productos reales</span>
+          <h2 class="section-heading" style="margin-bottom:0;">
+            <span class="reveal-mask" data-reveal><span class="reveal-line">Así se ven funcionando en celular</span></span>
+          </h2>
+        </div>
+
+        <div id="cases-stack" class="cases-stack"></div>
+      </div>
+    </section>
+
+    <!-- Panel 5: Cierre y Contacto Directo -->
+    <section id="contacto" class="panel-closing">
+      <div class="container">
+        <span class="panel-eyebrow" style="color:var(--accent-lime);" data-reveal="up">Contacto directo</span>
+        <h2 class="section-heading" style="margin-bottom:0.85rem;">
+          <span class="reveal-mask" data-reveal><span class="reveal-line">Llevemos tu sistema a producción</span></span>
+        </h2>
+        <p class="closing-lead" data-reveal="up" style="--reveal-delay:0.1s;">
+          Escríbeme directo y revisamos qué herramienta necesita tu negocio.
+        </p>
+
+        <div class="closing-ctas" data-reveal="up" style="--reveal-delay:0.18s;">
+          <a class="btn btn-lime" data-wa-default href="https://wa.me/51918760291" target="_blank" rel="noopener noreferrer">
+            WhatsApp · +51 918 760 291
+          </a>
+          <a id="contact-email" class="btn btn-outline-dark" href="mailto:nosoylokdrak@proton.me">
+            nosoylokdrak@proton.me
+          </a>
+        </div>
+
+        <footer class="footer-bar">
+          <span>© 2026 Lokdrak · Desarrollo de Sistemas &amp; Webs Local-First</span>
+          <div class="footer-links">
+            <a data-wa-default href="https://wa.me/51918760291" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            <a href="mailto:nosoylokdrak@proton.me">Correo</a>
+            <button type="button" data-social-pending="Instagram">Instagram</button>
+            <button type="button" data-social-pending="TikTok">TikTok</button>
+          </div>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal galería multi-pantalla -->
+  <div id="preview-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-panel">
+      <div class="modal-top">
+        <h3 id="modal-title">Vista del producto</h3>
+        <button id="modal-close" class="modal-close" type="button" aria-label="Cerrar galería">✕</button>
+      </div>
+      <img id="modal-img" class="modal-img" src="" alt="">
+      <div class="modal-nav">
+        <button id="modal-prev" class="btn btn-outline-light btn-sm" type="button">← Anterior</button>
+        <span id="modal-caption"></span>
+        <button id="modal-next" class="btn btn-outline-light btn-sm" type="button">Siguiente →</button>
+      </div>
+      <a id="modal-cta" class="btn btn-ink" style="width:100%;" href="https://wa.me/51918760291" target="_blank" rel="noopener noreferrer">
+        Cotizar este sistema por WhatsApp
+      </a>
+    </div>
+  </div>
+
+  <div id="app-toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script type="module" src="./scripts/main.js"></script>
+</body>
+</html>

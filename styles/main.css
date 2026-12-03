@@ -1,0 +1,324 @@
+/* Base, Floating Minimal Nav, Panel 1 (Centerpiece) & Panel 2 (Problem) */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  line-height: 1.5;
+  color: var(--text-ink);
+  background: var(--panel-ink);
+  overflow-x: hidden;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+.container {
+  width: min(100% - 2rem, var(--container-max));
+  margin-inline: auto;
+}
+
+/* Minimal Floating Header */
+.floating-nav {
+  position: fixed;
+  top: 0.85rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 40;
+  width: min(calc(100% - 1.5rem), 680px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.45rem 0.55rem 0.45rem 1rem;
+  border-radius: var(--radius-pill);
+  background: rgba(16, 18, 16, 0.84);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--border-dark);
+  color: var(--text-light);
+}
+
+.nav-brand {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 0.9rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.nav-links {
+  display: none;
+  gap: 1.15rem;
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--text-light-muted);
+}
+
+.nav-links a:hover {
+  color: var(--accent-lime);
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 48px;
+  padding: 0.75rem 1.45rem;
+  border-radius: var(--radius-pill);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  transition: transform 200ms var(--ease-flip), background-color 200ms var(--ease-flip);
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.btn-lime {
+  background: var(--accent-lime);
+  color: var(--panel-ink);
+}
+
+.btn-lime:hover {
+  background: #d9f88e;
+}
+
+.btn-ink {
+  background: var(--panel-ink);
+  color: var(--text-light);
+}
+
+.btn-ink:hover {
+  background: var(--accent-moss);
+}
+
+.btn-outline-dark {
+  border: 1.5px solid var(--border-dark);
+  color: var(--text-light);
+}
+
+.btn-outline-dark:hover {
+  border-color: var(--accent-lime);
+  color: var(--accent-lime);
+}
+
+.btn-outline-light {
+  border: 1.5px solid var(--panel-ink);
+  color: var(--panel-ink);
+}
+
+.btn-sm {
+  min-height: 36px;
+  padding: 0.4rem 0.95rem;
+  font-size: var(--text-xs);
+}
+
+/* Panel 1: Full-screen Centerpiece */
+.panel-hero {
+  position: relative;
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 5.5rem 1rem 3.5rem;
+  background:
+    radial-gradient(circle at 50% 35%, rgba(200, 241, 105, 0.14), transparent 55%),
+    var(--panel-ink);
+  color: var(--text-light);
+}
+
+.hero-center {
+  width: min(100%, 900px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero-kicker {
+  margin-bottom: 0.9rem;
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent-lime);
+}
+
+.hero-wordmark {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: var(--text-monument);
+  line-height: 0.88;
+  letter-spacing: -0.05em;
+  text-transform: uppercase;
+}
+
+.hero-phrase {
+  margin: 1.4rem auto 2rem;
+  max-width: 34ch;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(1.35rem, 1.05rem + 1.4vw, 2.1rem);
+  line-height: 1.2;
+  color: var(--text-light-muted);
+}
+
+/* Panel 2: Contrast Problem Panel */
+.panel-problem {
+  padding: clamp(4.5rem, 9vw, 7.5rem) 0;
+  background: var(--panel-cream);
+  color: var(--text-ink);
+  border-top: 5px solid var(--accent-terra);
+  text-align: center;
+}
+
+.panel-eyebrow {
+  display: inline-block;
+  margin-bottom: 0.85rem;
+  font-size: var(--text-xs);
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent-terra);
+}
+
+.problem-statement {
+  margin: 0 auto 2.5rem;
+  max-width: 24ch;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: var(--text-xl);
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+}
+
+.problem-statement em {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  color: var(--accent-moss);
+}
+
+.problem-frame {
+  width: min(100%, 620px);
+  margin: 0 auto;
+  padding: 1.4rem 1.25rem;
+  border-radius: var(--radius-lg);
+  border: 2.5px solid var(--panel-ink);
+  background: var(--panel-paper);
+  box-shadow: 8px 8px 0 var(--accent-terra);
+  display: grid;
+  gap: 1rem;
+  align-items: center;
+}
+
+.problem-graphic {
+  width: 100%;
+  max-width: 240px;
+  margin-inline: auto;
+}
+
+.problem-sub {
+  margin: 0;
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+}
+
+/* GPU Reveal Animations (reference-inspired) */
+.reveal-mask {
+  display: block;
+  overflow: hidden;
+}
+
+.reveal-line {
+  display: block;
+  transform: translateY(108%) rotate(3.5deg);
+  transform-origin: left bottom;
+  transition: transform 0.75s var(--ease-reveal);
+  transition-delay: var(--reveal-delay, 0s);
+}
+
+[data-reveal].is-visible .reveal-line,
+.reveal-mask.is-visible .reveal-line {
+  transform: translateY(0%) rotate(0deg);
+}
+
+[data-reveal='up'] {
+  opacity: 0;
+  transform: translate3d(0, 32px, 0);
+  transition: opacity 0.65s var(--ease-reveal), transform 0.75s var(--ease-reveal);
+  transition-delay: var(--reveal-delay, 0s);
+}
+
+[data-reveal='up'].is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+[data-reveal='clip'] {
+  clip-path: inset(10% 0 10% 0 round var(--radius-lg));
+  transform: scale(0.97);
+  opacity: 0.4;
+  transition:
+    clip-path 0.9s var(--ease-clip),
+    transform 0.8s var(--ease-reveal),
+    opacity 0.6s var(--ease-reveal);
+  transition-delay: var(--reveal-delay, 0s);
+}
+
+[data-reveal='clip'].is-visible {
+  clip-path: inset(0% 0 0% 0 round var(--radius-lg));
+  transform: scale(1);
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-line,
+  [data-reveal='up'],
+  [data-reveal='clip'] {
+    opacity: 1;
+    transform: none;
+    clip-path: none;
+    transition: none;
+  }
+}
+
+@media (min-width: 768px) {
+  .nav-links {
+    display: flex;
+  }
+
+  .problem-frame {
+    grid-template-columns: 0.85fr 1.15fr;
+    text-align: left;
+    padding: 1.75rem 2rem;
+  }
+}
