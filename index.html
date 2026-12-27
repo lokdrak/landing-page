@@ -1,160 +1,428 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#101210">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23101210'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23c8f169' font-family='sans-serif' font-weight='800' font-size='18'%3EL%3C/text%3E%3C/svg%3E">
-  <meta name="description" content="Lokdrak · Páginas web, ventas en línea, cartas digitales y herramientas pensadas para tu negocio.">
-  <title>Lokdrak · Sistemas Web y Soluciones a Medida</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Syne:wght@700;800&display=swap">
-  <link rel="stylesheet" href="./styles/tokens.css">
-  <link rel="stylesheet" href="./styles/main.css">
-  <link rel="stylesheet" href="./styles/sections.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#F7F3EB" />
+  <title>Alexis Temoche — Diseño, Código y Soluciones Digitales</title>
+  <meta
+    name="description"
+    content="Portafolio creativo de Alexis Temoche. Catálogos rápidos, páginas web que convierten, fidelización sin app y herramientas operativas para negocios reales. Casos en producción: Mardonio Chicharronería Café y Ramos Coffee."
+  />
+
+  <!-- Open Graph / Previews -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_PE" />
+  <meta property="og:title" content="Alexis Temoche — Diseño, Código y Ventas" />
+  <meta
+    property="og:description"
+    content="Catálogos rápidos, webs que convierten, recurrencia sin app y herramientas operativas a medida. Mira los expedientes reales de Mardonio y Ramos Coffee."
+  />
+  <meta property="og:url" content="https://lokdrak.github.io/landing-page/" />
+  <meta property="og:image" content="https://lokdrak.github.io/landing-page/assets/mockup-mardonio.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23141414'/%3E%3Ctext x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' fill='%23E05A3A' font-family='Impact,sans-serif' font-size='18'%3EA%3C/text%3E%3C/svg%3E"
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+  />
+  <link rel="stylesheet" href="./styles/tokens.css" />
+  <link rel="stylesheet" href="./styles/layout.css" />
+  <link rel="stylesheet" href="./styles/creative.css" />
+  <link rel="stylesheet" href="./styles/overlays.css" />
 </head>
 <body>
-  <header class="floating-nav">
-    <a class="nav-brand" href="#portada">Lokdrak</a>
-    <nav class="nav-links" aria-label="Navegación">
-      <a href="#problema">Problema</a>
-      <a href="#solucion">Solución</a>
-      <a href="#casos">Casos</a>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- Header editorial -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand-mark" href="#inicio" aria-label="Alexis Temoche — Inicio">
+        AT<span class="brand-dot">.</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navegación principal">
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#casos">Casos</a>
+        <a href="#proceso">Proceso</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <div class="header-actions">
+        <a
+          class="icon-btn icon-btn--header"
+          data-ig-link
+          href="https://instagram.com/josealexis0202"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Abrir Instagram"
+          title="Instagram"
+        >
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+            <circle cx="12" cy="12" r="4"></circle>
+            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle>
+          </svg>
+        </a>
+        <a
+          class="icon-btn icon-btn--header"
+          data-mail-link
+          href="mailto:alexistemoche0202@gmail.com"
+          aria-label="Enviar correo"
+          title="Enviar correo"
+        >
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+            <path d="m22 7-10 6L2 7"></path>
+          </svg>
+        </a>
+        <a
+          class="btn btn-coral btn-sm header-cta"
+          data-wa-link
+          href="https://wa.me/51918760291"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Hablemos →
+        </a>
+        <button
+          id="menu-toggle"
+          class="menu-toggle"
+          type="button"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobile-drawer" class="mobile-drawer" aria-label="Menú móvil" hidden>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#casos">Casos reales</a>
+      <a href="#proceso">Proceso</a>
       <a href="#contacto">Contacto</a>
+      <div class="drawer-icons">
+        <a class="icon-btn" data-ig-link href="https://instagram.com/josealexis0202" target="_blank" rel="noopener noreferrer" aria-label="Abrir Instagram">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+            <circle cx="12" cy="12" r="4"></circle>
+            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle>
+          </svg>
+        </a>
+        <a class="icon-btn" data-mail-link href="mailto:alexistemoche0202@gmail.com" aria-label="Enviar correo">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+            <path d="m22 7-10 6L2 7"></path>
+          </svg>
+        </a>
+        <a class="btn btn-coral" data-wa-link href="https://wa.me/51918760291" target="_blank" rel="noopener noreferrer">
+          WhatsApp →
+        </a>
+      </div>
     </nav>
-    <a class="btn btn-lime btn-sm" data-wa-default href="https://wa.me/51918760291" target="_blank" rel="noopener noreferrer">
-      WhatsApp
-    </a>
   </header>
 
-  <main>
-    <!-- Panel 1: Portada / Pieza Central -->
-    <section id="portada" class="panel-hero">
-      <div class="hero-center">
-        <span class="hero-kicker" data-reveal="up">Soluciones web hechas para tu negocio</span>
-        <h1 class="hero-wordmark">
-          <span class="reveal-mask" data-reveal><span class="reveal-line">LOKDRAK</span></span>
-        </h1>
-        <p class="hero-phrase" data-reveal="up" style="--reveal-delay:0.14s;">
-          Páginas web, ventas en línea y herramientas pensadas para tu negocio.
-        </p>
-        <div data-reveal="up" style="--reveal-delay:0.24s;">
-          <a class="btn btn-lime" href="#casos">Ver proyectos reales</a>
+  <main id="contenido">
+    <!-- Hero Póster Editorial -->
+    <section id="inicio" class="hero paper-grid">
+      <span class="margin-label margin-label--left" aria-hidden="true">LIMA / CALLAO — SOLUCIONES A MEDIDA</span>
+      <span class="margin-label margin-label--right" aria-hidden="true">WEB · CATÁLOGOS · SISTEMAS</span>
+
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="availability-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Disponible para nuevos proyectos
+          </div>
+
+          <h1 class="poster-title">
+            <span>DISEÑO.</span>
+            <span>CÓDIGO.</span>
+            <span class="text-coral">VENTAS.</span>
+          </h1>
+
+          <p class="hero-lead">
+            Construyo catálogos rápidos, páginas web que convierten, sistemas de recurrencia sin app y
+            herramientas operativas para negocios reales que quieren atender mejor y vender más.
+          </p>
+
+          <div class="hero-ctas">
+            <a class="btn btn-ink" href="#casos">Ver casos reales</a>
+            <a class="btn btn-coral" href="#contacto">Hablemos hoy →</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" style="--delay: 0.12s;">
+          <div class="avatar-stage">
+            <div class="avatar-circle" aria-hidden="true"></div>
+            <img
+              class="hero-avatar"
+              src="./assets/alexis-avatar.svg"
+              alt="Avatar ilustrado de Alexis Temoche"
+            />
+
+            <!-- Etiqueta inclinada flotante -->
+            <div class="floating-tag">
+              <span class="tag-star" aria-hidden="true">✳</span>
+              <span>DISEÑO · CÓDIGO · RESULTADOS</span>
+            </div>
+
+            <!-- Sello circular giratorio -->
+            <div class="spinning-stamp" aria-hidden="true">
+              <svg viewBox="0 0 120 120" width="112" height="112">
+                <defs>
+                  <path
+                    id="stamp-circle"
+                    d="M 60, 60 m -44, 0 a 44,44 0 1,1 88,0 a 44,44 0 1,1 -88,0"
+                  />
+                </defs>
+                <text font-size="9.5" font-weight="800" letter-spacing="1.6" fill="#141414">
+                  <textPath href="#stamp-circle">
+                    DISPONIBLE · NUEVOS PROYECTOS · 2026 ·
+                  </textPath>
+                </text>
+              </svg>
+              <span class="stamp-center">→</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Panel 2: El Problema Real -->
-    <section id="problema" class="panel-problem">
-      <div class="container">
-        <span class="panel-eyebrow" data-reveal="up">El problema real</span>
-        <h2 class="problem-statement">
-          <span class="reveal-mask" data-reveal><span class="reveal-line">Tu negocio pierde ventas cuando depende de <em>PDFs lentos y chats sueltos</em></span></span>
-        </h2>
+    <!-- Sobre mí (Polaroid con cinta) + Servicios (Stickers) -->
+    <section id="sobre-mi" class="section paper-grid section--bordered">
+      <div class="container about-layout">
+        <div class="polaroid-wrap reveal">
+          <div class="polaroid-card">
+            <span class="tape tape--left" aria-hidden="true"></span>
+            <span class="tape tape--right" aria-hidden="true"></span>
+            <div class="polaroid-frame">
+              <img src="./assets/alexis-avatar.svg" alt="Avatar de Alexis Temoche" />
+            </div>
+            <p class="polaroid-caption">Hola, soy Alexis ✦</p>
+          </div>
 
-        <div class="problem-frame" data-reveal="clip">
-          <svg class="problem-graphic" viewBox="0 0 240 160" fill="none" aria-hidden="true">
-            <rect x="10" y="14" width="220" height="132" rx="18" fill="#101210"/>
-            <rect x="24" y="30" width="94" height="16" rx="8" fill="#e05a2b"/>
-            <rect x="24" y="58" width="192" height="12" rx="6" fill="#2c312c"/>
-            <rect x="24" y="80" width="150" height="12" rx="6" fill="#2c312c"/>
-            <circle cx="192" cy="116" r="20" fill="#c8f169"/>
-            <path d="M184 116l6 6 11-12" stroke="#101210" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-          <p class="problem-sub">
-            Menús que tardan en abrir, clientes que compran una vez y se olvidan de volver, y prospectos perdidos en notas o mensajes sin seguimiento.
+          <div class="about-copy">
+            <span class="hand-note">un poco sobre mí ↴</span>
+            <p>
+              Combino diseño claro y código ligero para quitarle fricción a negocios locales:
+              adiós a los menús en PDF lentos y a los pedidos perdidos en chats eternos.
+            </p>
+            <p class="signature">Alexis Temoche</p>
+          </div>
+        </div>
+
+        <div class="services-block">
+          <div class="block-header reveal">
+            <span class="kicker-tag">Qué construyo</span>
+            <h2 class="section-display">SOLUCIONES A MEDIDA</h2>
+          </div>
+
+          <div id="services-grid" class="stickers-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Casos de Éxito en Banda Oscura (Carpetas Apiladas) -->
+    <section id="casos" class="section section--dark">
+      <div class="container">
+        <div class="dark-head reveal">
+          <div>
+            <span class="kicker-tag kicker-tag--dark">Expedientes reales</span>
+            <h2 class="section-display section-display--light">CASOS EN PRODUCCIÓN</h2>
+          </div>
+          <p class="dark-sub">
+            Hoy mis dos despliegues públicos son gastronómicos, pero el patrón —rapidez móvil, cero
+            fricción y operación local— aplica a cualquier comercio.
           </p>
         </div>
+
+        <div id="cases-stack" class="folders-stack"></div>
       </div>
     </section>
 
-    <!-- Panel 3: La Solución / Piezas a Medida -->
-    <section id="solucion" class="panel-solution">
+    <!-- Proceso en 3 etiquetas -->
+    <section id="proceso" class="section paper-grid section--bordered">
       <div class="container">
-        <span class="panel-eyebrow" data-reveal="up">Piezas a medida</span>
-        <h2 class="section-heading">
-          <span class="reveal-mask" data-reveal><span class="reveal-line">Herramientas ligeras hechas para funcionar hoy</span></span>
-        </h2>
-
-        <div id="piece-tabs" class="piece-tabs" role="group" aria-label="Selecciona una pieza digital"></div>
-
-        <div class="stage-3d-wrap" data-reveal="up">
-          <article id="solution-stage" class="solution-stage" aria-live="polite">
-            <span id="stage-badge" class="stage-badge"></span>
-            <h3 id="stage-title" class="stage-title"></h3>
-            <p id="stage-copy" class="stage-copy"></p>
-            <a id="stage-cta" class="btn btn-lime" href="https://wa.me/51918760291" target="_blank" rel="noopener noreferrer">
-              Cotizar esta pieza por WhatsApp
-            </a>
-          </article>
+        <div class="block-header reveal">
+          <span class="kicker-tag">Cómo trabajo</span>
+          <h2 class="section-display">SIMPLE Y DIRECTO</h2>
         </div>
+
+        <div id="process-grid" class="process-grid"></div>
       </div>
     </section>
 
-    <!-- Panel 4: Casos y Productos Reales (3 pantallas por proyecto) -->
-    <section id="casos" class="panel-cases">
-      <div class="container">
-        <div class="cases-header" data-reveal="up">
-          <span class="panel-eyebrow">Casos y productos reales</span>
-          <h2 class="section-heading" style="margin-bottom:0;">
-            <span class="reveal-mask" data-reveal><span class="reveal-line">Así se ven funcionando en celular</span></span>
+    <!-- Cierre Creativo en Banda Oscura -->
+    <section id="contacto" class="section section--dark section--closing">
+      <div class="container closing-grid">
+        <div class="closing-copy reveal">
+          <span class="kicker-tag kicker-tag--coral">Contacto directo</span>
+          <h2 class="closing-title">
+            HAGAMOS ALGO <span class="text-mustard">QUE SE NOTE.</span>
           </h2>
-        </div>
+          <p class="dark-sub">
+            Elige qué necesitas destrabar y ábreme un chat con el mensaje listo, o escríbeme
+            directo por Instagram o correo tocando los íconos.
+          </p>
 
-        <div id="cases-stack" class="cases-stack"></div>
-      </div>
-    </section>
+          <!-- Solo íconos directos (sin exponer @usuario, correo ni número en texto) -->
+          <div class="icon-channels" aria-label="Canales directos">
+            <a
+              class="channel-icon-card channel-icon-card--ig"
+              data-ig-link
+              href="https://instagram.com/josealexis0202"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Abrir perfil de Instagram"
+              title="Instagram"
+            >
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+                <circle cx="12" cy="12" r="4"></circle>
+                <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"></circle>
+              </svg>
+            </a>
 
-    <!-- Panel 5: Cierre y Contacto Directo -->
-    <section id="contacto" class="panel-closing">
-      <div class="container">
-        <span class="panel-eyebrow" style="color:var(--accent-lime);" data-reveal="up">Contacto directo</span>
-        <h2 class="section-heading" style="margin-bottom:0.85rem;">
-          <span class="reveal-mask" data-reveal><span class="reveal-line">Llevemos tu sistema a producción</span></span>
-        </h2>
-        <p class="closing-lead" data-reveal="up" style="--reveal-delay:0.1s;">
-          Escríbeme directo y revisamos qué herramienta necesita tu negocio.
-        </p>
+            <a
+              class="channel-icon-card channel-icon-card--mail"
+              data-mail-link
+              href="mailto:alexistemoche0202@gmail.com"
+              aria-label="Enviar correo electrónico"
+              title="Correo"
+            >
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-10 6L2 7"></path>
+              </svg>
+            </a>
 
-        <div class="closing-ctas" data-reveal="up" style="--reveal-delay:0.18s;">
-          <a class="btn btn-lime" data-wa-default href="https://wa.me/51918760291" target="_blank" rel="noopener noreferrer">
-            WhatsApp · +51 918 760 291
-          </a>
-          <a id="contact-email" class="btn btn-outline-dark" href="mailto:nosoylokdrak@proton.me">
-            nosoylokdrak@proton.me
-          </a>
-        </div>
-
-        <footer class="footer-bar">
-          <span>© 2026 Lokdrak · Páginas Web y Herramientas a Medida</span>
-          <div class="footer-links">
-            <a data-wa-default href="https://wa.me/51918760291" target="_blank" rel="noopener noreferrer">WhatsApp</a>
-            <a href="mailto:nosoylokdrak@proton.me">Correo</a>
-            <button type="button" data-social-pending="Instagram">Instagram</button>
-            <button type="button" data-social-pending="TikTok">TikTok</button>
+            <a
+              class="channel-icon-card channel-icon-card--wa"
+              data-wa-link
+              href="https://wa.me/51918760291"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Escribir por WhatsApp"
+              title="WhatsApp"
+            >
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+              </svg>
+            </a>
           </div>
-        </footer>
+        </div>
+
+        <div class="diagnostic-card reveal" style="--delay: 0.1s;">
+          <span class="diag-label">1. ¿Qué necesitas hoy?</span>
+          <div id="topic-chips" class="topic-chips" role="group" aria-label="Temas de consulta"></div>
+
+          <div class="message-preview" aria-live="polite">
+            <span class="diag-label">2. Mensaje listo</span>
+            <p id="diagnostic-preview"></p>
+          </div>
+
+          <a
+            id="diagnostic-cta"
+            class="btn btn-coral btn-block"
+            href="https://wa.me/51918760291"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Enviar por WhatsApp →
+          </a>
+        </div>
       </div>
     </section>
   </main>
 
-  <!-- Modal galería multi-pantalla -->
-  <div id="preview-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
-    <div class="modal-panel">
-      <div class="modal-top">
-        <h3 id="modal-title">Vista del producto</h3>
-        <button id="modal-close" class="modal-close" type="button" aria-label="Cerrar galería">✕</button>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>AT.</strong> Alexis Temoche · Diseño, código y soluciones digitales.</p>
+      <div class="footer-icons">
+        <a class="icon-btn icon-btn--dark" data-ig-link href="https://instagram.com/josealexis0202" target="_blank" rel="noopener noreferrer" aria-label="Abrir Instagram" title="Instagram">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+            <circle cx="12" cy="12" r="4"></circle>
+            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle>
+          </svg>
+        </a>
+        <a class="icon-btn icon-btn--dark" data-mail-link href="mailto:alexistemoche0202@gmail.com" aria-label="Enviar correo" title="Correo">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+            <path d="m22 7-10 6L2 7"></path>
+          </svg>
+        </a>
+        <a class="icon-btn icon-btn--dark" data-wa-link href="https://wa.me/51918760291" target="_blank" rel="noopener noreferrer" aria-label="Abrir WhatsApp" title="WhatsApp">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+          </svg>
+        </a>
       </div>
-      <img id="modal-img" class="modal-img" src="" alt="">
-      <div class="modal-nav">
-        <button id="modal-prev" class="btn btn-outline-light btn-sm" type="button">← Anterior</button>
-        <span id="modal-caption"></span>
-        <button id="modal-next" class="btn btn-outline-light btn-sm" type="button">Siguiente →</button>
+    </div>
+  </footer>
+
+  <!-- Modal Expediente Completo -->
+  <div
+    id="case-modal"
+    class="modal-backdrop"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-case-title"
+    hidden
+  >
+    <div class="modal-sheet" role="document">
+      <div class="modal-visual">
+        <img id="modal-case-img" src="" alt="" />
+        <button id="modal-close" class="modal-close" type="button" aria-label="Cerrar expediente">
+          ✕
+        </button>
       </div>
-      <a id="modal-cta" class="btn btn-ink" style="width:100%;" href="https://wa.me/51918760291" target="_blank" rel="noopener noreferrer">
-        Cotizar este sistema por WhatsApp
-      </a>
+
+      <div class="modal-body">
+        <div class="modal-meta-row">
+          <span id="modal-case-category" class="kicker-tag"></span>
+          <div id="modal-case-palette" class="palette-dots" aria-label="Paleta del proyecto"></div>
+        </div>
+
+        <h3 id="modal-case-title" class="modal-title"></h3>
+        <p id="modal-case-location" class="modal-location"></p>
+
+        <div class="modal-block">
+          <h4>El reto</h4>
+          <p id="modal-case-problem"></p>
+        </div>
+
+        <div class="modal-block">
+          <h4>Qué construimos</h4>
+          <p id="modal-case-solution"></p>
+        </div>
+
+        <div class="modal-block">
+          <h4>Entregables</h4>
+          <ul id="modal-case-deliverables" class="deliverables-list"></ul>
+        </div>
+
+        <div class="modal-actions">
+          <a id="modal-live-link" class="btn btn-ink" href="#" target="_blank" rel="noopener noreferrer">
+            Probar demo en vivo ↗
+          </a>
+          <a id="modal-wa-link" class="btn btn-coral" href="#" target="_blank" rel="noopener noreferrer">
+            Quiero algo similar →
+          </a>
+        </div>
+      </div>
     </div>
   </div>
 

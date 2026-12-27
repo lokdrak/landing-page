@@ -1,50 +1,149 @@
-/* Design tokens: artistic high-contrast 5-panel system */
 :root {
-  /* Panel Surfaces */
-  --panel-ink: #101210;
-  --panel-ink-soft: #1a1e1a;
-  --panel-cream: #f4ede2;
-  --panel-paper: #fbf7f0;
-  --panel-moss: #152b22;
+  /* Paleta Editorial Creativa (NK + Alex Morgan + Robin) */
+  --paper: #f7f3eb;
+  --surface: #fffdf9;
+  --ink: #141414;
+  --ink-soft: #4e4b45;
+  --dark-bg: #141414;
+  --dark-surface: #1e1e1b;
 
-  /* Text */
-  --text-ink: #141614;
-  --text-muted: #50544e;
-  --text-light: #f4ede2;
-  --text-light-muted: #b6bdb4;
+  /* Acentos vivos controlados */
+  --coral: #e05a3a;
+  --coral-hover: #c94b2d;
+  --mustard: #ebb434;
+  --forest: #1f3d32;
+  --slate: #2b5b84;
+  --cream-line: rgba(20, 20, 20, 0.065);
 
-  /* Bold Frame & Accent Colors */
-  --accent-lime: #c8f169;
-  --accent-terra: #e05a2b;
-  --accent-moss: #1f5c43;
-  --accent-sky: #7bdff2;
+  /* Tipografías */
+  --font-display: 'Anton', Impact, 'Arial Narrow', sans-serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-hand: 'Caveat', 'Segoe Script', cursive;
 
-  /* Borders & Shadows */
-  --border-dark: rgba(244, 237, 226, 0.16);
-  --border-light: rgba(20, 22, 20, 0.14);
-  --shadow-frame: 0 22px 44px -18px rgba(16, 18, 16, 0.28);
-
-  /* Typography */
-  --font-display: 'Syne', system-ui, -apple-system, sans-serif;
-  --font-serif: 'Instrument Serif', 'Iowan Old Style', Georgia, serif;
-  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-
-  /* Fluid Type Scale */
-  --text-xs: clamp(0.76rem, 0.72rem + 0.15vw, 0.85rem);
-  --text-sm: clamp(0.9rem, 0.86rem + 0.2vw, 1rem);
-  --text-base: clamp(1rem, 0.96rem + 0.24vw, 1.12rem);
-  --text-lg: clamp(1.2rem, 1.05rem + 0.65vw, 1.55rem);
-  --text-xl: clamp(1.85rem, 1.35rem + 2.2vw, 3.15rem);
-  --text-monument: clamp(2.55rem, 12vw, 9.5rem);
-
-  /* Layout */
-  --container-max: 1040px;
-  --radius-md: 18px;
-  --radius-lg: 26px;
+  /* Geometría neo-brutalista */
+  --container-max: 1140px;
+  --border-ink: 2px solid var(--ink);
+  --border-light: 2px solid rgba(247, 243, 235, 0.2);
+  --shadow-offset: 4px 4px 0 var(--ink);
+  --shadow-offset-lg: 6px 6px 0 var(--ink);
+  --shadow-coral: 5px 5px 0 var(--coral);
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
   --radius-pill: 999px;
 
-  /* GPU Curves (reference-inspired) */
-  --ease-reveal: cubic-bezier(0.7, 0, 0.3, 1);
-  --ease-clip: cubic-bezier(0.9, 0, 0.1, 1);
-  --ease-flip: cubic-bezier(0.22, 1, 0.36, 1);
+  /* Movimiento */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 160ms;
+  --duration-base: 300ms;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.55;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+body.modal-open {
+  overflow: hidden;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+h1,
+h2,
+h3,
+h4,
+p,
+ul {
+  margin: 0;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+:focus-visible {
+  outline: 3px solid var(--coral);
+  outline-offset: 3px;
+}
+
+/* Textura de papel con cuadrícula editorial sutil */
+.paper-grid {
+  background-color: var(--paper);
+  background-image:
+    linear-gradient(to right, var(--cream-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--cream-line) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.text-coral {
+  color: var(--coral);
+}
+
+.text-mustard {
+  color: var(--mustard);
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--coral);
+  color: var(--surface);
+  font-weight: 700;
+  padding: 0.65rem 1rem;
+  z-index: 300;
+}
+
+.skip-link:focus {
+  left: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550" role="img" aria-label="Maqueta de Ramos Coffee">
+  <defs>
+    <linearGradient id="bg-r" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EEF1EC"/>
+      <stop offset="100%" stop-color="#DFE6DC"/>
+    </linearGradient>
+    <filter id="sh-r" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#17241E" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="550" fill="url(#bg-r)"/>
+  <circle cx="140" cy="110" r="150" fill="#1F3D32" fill-opacity="0.06"/>
+  <circle cx="690" cy="460" r="170" fill="#6F4E37" fill-opacity="0.08"/>
+
+  <!-- Phone Frame -->
+  <g filter="url(#sh-r)">
+    <rect x="318" y="42" width="236" height="466" rx="34" fill="#181C1A"/>
+    <rect x="328" y="52" width="216" height="446" rx="26" fill="#FAF9F6"/>
+  </g>
+  <rect x="402" y="62" width="68" height="10" rx="5" fill="#181C1A"/>
+
+  <!-- Brand Header -->
+  <text x="436" y="96" text-anchor="middle" font-family="Georgia, serif" font-size="15" font-weight="700" letter-spacing="0.8" fill="#1F3D32">RAMOS COFFEE</text>
+  <text x="436" y="110" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" letter-spacing="1.6" fill="#6F5E4F">EXPERIENCIA CAFETERA</text>
+
+  <!-- Editorial Card -->
+  <rect x="342" y="126" width="188" height="92" rx="14" fill="#1F3D32"/>
+  <text x="358" y="156" font-family="Georgia, serif" font-style="italic" font-size="15" fill="#FAF9F6">Desde 2012</text>
+  <text x="358" y="176" font-family="Arial, sans-serif" font-size="9.5" fill="#CFE0D6">Historia, origen y pedidos</text>
+  <text x="358" y="191" font-family="Arial, sans-serif" font-size="9.5" fill="#CFE0D6">sin descargar aplicaciones.</text>
+
+  <!-- Category Pills -->
+  <rect x="342" y="232" width="56" height="22" rx="11" fill="#1F3D32"/>
+  <text x="370" y="246" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="700" fill="#FFFFFF">Café</text>
+  <rect x="404" y="232" width="58" height="22" rx="11" fill="#FFFFFF" stroke="#DCE2D9"/>
+  <text x="433" y="246" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#5C5A54">Fríos</text>
+  <rect x="468" y="232" width="62" height="22" rx="11" fill="#FFFFFF" stroke="#DCE2D9"/>
+  <text x="499" y="246" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#5C5A54">Postres</text>
+
+  <!-- Product Grid -->
+  <rect x="342" y="266" width="88" height="104" rx="12" fill="#FFFFFF" stroke="#E5E0D5"/>
+  <rect x="350" y="274" width="72" height="52" rx="8" fill="#B58E6B"/>
+  <text x="350" y="344" font-family="Arial, sans-serif" font-size="9.5" font-weight="700" fill="#161616">Flat White</text>
+  <text x="350" y="358" font-family="Arial, sans-serif" font-size="8.5" fill="#1F3D32">S/ 12.00</text>
+
+  <rect x="442" y="266" width="88" height="104" rx="12" fill="#FFFFFF" stroke="#E5E0D5"/>
+  <rect x="450" y="274" width="72" height="52" rx="8" fill="#7D5A44"/>
+  <text x="450" y="344" font-family="Arial, sans-serif" font-size="9.5" font-weight="700" fill="#161616">Cold Brew</text>
+  <text x="450" y="358" font-family="Arial, sans-serif" font-size="8.5" fill="#1F3D32">S/ 14.00</text>
+
+  <!-- Club Badge -->
+  <rect x="342" y="384" width="188" height="48" rx="12" fill="#EBF2EE" stroke="#C7D9CF"/>
+  <text x="358" y="405" font-family="Arial, sans-serif" font-size="9.5" font-weight="700" fill="#1F3D32">Club Ramos PWA</text>
+  <text x="358" y="420" font-family="Arial, sans-serif" font-size="8.5" fill="#466357">Sellos digitales desde tu navegador</text>
+
+  <!-- Cart Bar -->
+  <rect x="342" y="446" width="188" height="36" rx="18" fill="#161616"/>
+  <text x="364" y="468" font-family="Arial, sans-serif" font-size="9.5" font-weight="600" fill="#FAF9F6">2 ítems · S/ 26.00</text>
+  <text x="514" y="468" text-anchor="end" font-family="Arial, sans-serif" font-size="9.5" font-weight="700" fill="#BBD6C8">Pedir →</text>
+
+  <!-- Floating Left Info Card -->
+  <g filter="url(#sh-r)">
+    <rect x="74" y="170" width="212" height="108" rx="18" fill="#FFFFFF" stroke="#E5E0D5"/>
+    <text x="94" y="200" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1" fill="#1F3D32">EXPERIENCIA MÓVIL</text>
+    <text x="94" y="224" font-family="Georgia, serif" font-size="20" fill="#161616">Carta QR + Club</text>
+    <text x="94" y="244" font-family="Arial, sans-serif" font-size="11.5" fill="#5C5A54">Carrito directo a WhatsApp</text>
+    <text x="94" y="262" font-family="Arial, sans-serif" font-size="11" font-weight="600" fill="#6F4E37">0% comisiones</text>
+  </g>
+
+  <!-- Floating Right Pill -->
+  <g filter="url(#sh-r)">
+    <rect x="586" y="274" width="144" height="58" rx="14" fill="#FFFFFF" stroke="#E5E0D5"/>
+    <text x="604" y="298" font-family="Arial, sans-serif" font-size="9.5" font-weight="700" fill="#1F3D32">PWA LIGERA</text>
+    <text x="604" y="316" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#161616">Carga instantánea</text>
+  </g>
+</svg>

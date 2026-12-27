@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 400" role="img" aria-label="Avatar ilustrado de Alexis Temoche">
+  <defs>
+    <clipPath id="clip-bust">
+      <rect x="0" y="0" width="360" height="400"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip-bust)">
+    <!-- Shoulders / Overshirt -->
+    <path d="M52 400 C56 322, 102 288, 180 286 C258 288, 304 322, 308 400 Z" fill="#141414"/>
+    <path d="M132 288 L180 362 L228 288 L206 286 L180 326 L154 286 Z" fill="#F7F3EB"/>
+    <!-- Terracotta Shirt Accent Pocket -->
+    <rect x="218" y="346" width="36" height="32" rx="4" fill="#232320" stroke="#3A3A35" stroke-width="2"/>
+    <line x1="226" y1="354" x2="246" y2="354" stroke="#E05A3A" stroke-width="3" stroke-linecap="round"/>
+    <!-- Mustard Lapel Pin -->
+    <circle cx="136" cy="340" r="6" fill="#EBB434"/>
+
+    <!-- Neck -->
+    <rect x="154" y="246" width="52" height="58" rx="18" fill="#D9A37C"/>
+    <path d="M154 268 Q180 288 206 268 L206 246 L154 246 Z" fill="#C48B65"/>
+
+    <!-- Ears -->
+    <circle cx="110" cy="186" r="18" fill="#D9A37C"/>
+    <circle cx="250" cy="186" r="18" fill="#D9A37C"/>
+    <circle cx="112" cy="186" r="9" fill="#C48B65"/>
+    <circle cx="248" cy="186" r="9" fill="#C48B65"/>
+
+    <!-- Face -->
+    <path d="M114 148 C114 96, 246 96, 246 148 L244 202 C240 246, 214 266, 180 266 C146 266, 120 246, 116 202 Z" fill="#E2AE88"/>
+
+    <!-- Subtle Cheek Warmth -->
+    <ellipse cx="138" cy="204" rx="12" ry="7" fill="#D98A6C" opacity="0.35"/>
+    <ellipse cx="222" cy="204" rx="12" ry="7" fill="#D98A6C" opacity="0.35"/>
+
+    <!-- Hair (Modern Textured Style) -->
+    <path d="M106 168 C96 112, 124 68, 182 64 C236 60, 266 102, 254 166 C246 140, 232 126, 210 122 C188 134, 152 134, 132 118 C118 128, 110 144, 106 168 Z" fill="#181816"/>
+    <path d="M132 104 Q158 76 196 82 Q226 86 244 114" fill="none" stroke="#2D2D2A" stroke-width="6" stroke-linecap="round"/>
+    <path d="M148 118 Q174 102 204 110" fill="none" stroke="#2D2D2A" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Eyebrows -->
+    <path d="M134 160 Q148 152 162 158" fill="none" stroke="#181816" stroke-width="5.5" stroke-linecap="round"/>
+    <path d="M198 158 Q212 152 226 160" fill="none" stroke="#181816" stroke-width="5.5" stroke-linecap="round"/>
+
+    <!-- Stylish Round/Square Glasses -->
+    <rect x="128" y="168" width="42" height="32" rx="10" fill="#FFFDF9" fill-opacity="0.16" stroke="#141414" stroke-width="4.5"/>
+    <rect x="190" y="168" width="42" height="32" rx="10" fill="#FFFDF9" fill-opacity="0.16" stroke="#141414" stroke-width="4.5"/>
+    <line x1="170" y1="182" x2="190" y2="182" stroke="#141414" stroke-width="4.5"/>
+    <line x1="112" y1="178" x2="128" y2="180" stroke="#141414" stroke-width="4"/>
+    <line x1="232" y1="180" x2="248" y2="178" stroke="#141414" stroke-width="4"/>
+
+    <!-- Eyes -->
+    <circle cx="150" cy="184" r="5" fill="#141414"/>
+    <circle cx="210" cy="184" r="5" fill="#141414"/>
+    <circle cx="152" cy="182" r="1.8" fill="#FFFFFF"/>
+    <circle cx="212" cy="182" r="1.8" fill="#FFFFFF"/>
+
+    <!-- Nose -->
+    <path d="M180 186 L176 208 Q180 212 186 208" fill="none" stroke="#B97F5A" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Confident Warm Smile -->
+    <path d="M162 226 Q180 242 200 226" fill="none" stroke="#141414" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Subtle Graphic Doodle Sparkles -->
+    <path d="M294 94 L298 106 L310 110 L298 114 L294 126 L290 114 L278 110 L290 106 Z" fill="#EBB434"/>
+    <circle cx="72" cy="134" r="7" fill="#1F3D32"/>
+  </g>
+</svg>
