@@ -1,7 +1,7 @@
 export const CONTACT_CONFIG = {
   brandName: 'Alexis Temoche',
   whatsappNumber: '51918760291',
-  instagramUrl: 'https://instagram.com/josealexis0202',
+  instagramUrl: 'https://www.instagram.com/alexistemoche.dev/',
   email: 'alexistemoche0202@gmail.com',
   portfolioUrl: 'https://lokdrak.github.io/landing-page/',
 };
@@ -11,6 +11,10 @@ export const DEFAULT_CONTACT_MESSAGE =
 
 export function buildWhatsAppUrl(message) {
   return `https://wa.me/${CONTACT_CONFIG.whatsappNumber}?text=${encodeURIComponent(message)}`;
+}
+
+export function buildEmailComposeUrl(subject, body) {
+  return `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(CONTACT_CONFIG.email)}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 }
 
 export const FEATURED_CASES = [

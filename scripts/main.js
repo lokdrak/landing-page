@@ -6,12 +6,14 @@ import {
   PROCESS_STEPS,
   DIAGNOSTIC_TOPICS,
   buildWhatsAppUrl,
+  buildEmailComposeUrl,
 } from './data/portfolio-data.js';
 import { createCaseModal } from './modules/case-modal.js';
 import {
   initMobileNav,
   initRevealObserver,
   initDiagnosticSelector,
+  showToast,
 } from './modules/ui-interactions.js';
 
 const SERVICE_ICONS = {
@@ -110,9 +112,29 @@ function renderProcess() {
   });
 }
 
+function copyEmailQuietly(email) {
+  if (navigator.clipboard && window.isSecureContext) {
+    return navigator.clipboard.writeText(email).then(() => true).catch(() => false);
+  }
+  try {
+    const temp = document.createElement('textarea');
+    temp.value = email;
+    temp.setAttribute('readonly', '');
+    temp.style.position = 'fixed';
+    temp.style.opacity = '0';
+    document.body.appendChild(temp);
+    temp.select();
+    const ok = document.execCommand('copy');
+    document.body.removeChild(temp);
+    return Promise.resolve(ok);
+  } catch {
+    return Promise.resolve(false);
+  }
+}
+
 function hydrateContactLinks() {
   const waUrl = buildWhatsAppUrl(DEFAULT_CONTACT_MESSAGE);
-  const mailUrl = `mailto:${CONTACT_CONFIG.email}`;
+  const mailUrl = buildEmailComposeUrl('Consulta desde tu portafolio', DEFAULT_CONTACT_MESSAGE);
 
   document.querySelectorAll('[data-wa-link]').forEach((link) => {
     link.href = waUrl;
@@ -122,6 +144,13 @@ function hydrateContactLinks() {
   });
   document.querySelectorAll('[data-mail-link]').forEach((link) => {
     link.href = mailUrl;
+    link.setAttribute('target', '_blank');
+    link.setAttribute('rel', 'noopener noreferrer');
+    link.addEventListener('click', () => {
+      copyEmailQuietly(CONTACT_CONFIG.email).then((copied) => {
+        showToast(copied ? 'Abriendo correo · dirección copiada' : 'Abriendo correo...');
+      });
+    });
   });
 }
 
